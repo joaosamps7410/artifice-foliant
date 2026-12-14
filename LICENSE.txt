@@ -1,0 +1,31 @@
+﻿FOLIANT · FREEWARE LICENSE / LICENÇA DE USO GRATUITO
+© 2026 Artifice Studio · https://artificestudio.com.br
+
+ENGLISH
+1. Foliant is free. You may use it at no cost, for personal and
+   commercial work, on as many computers as you like.
+2. You may not sell, resell, rent, sublicense or redistribute the
+   Foliant files (including Foliant.mzp), alone or bundled with other
+   products, nor publish them for download elsewhere. To share
+   Foliant, share the official link: https://artificestudio.com.br/foliant
+3. You may not remove the Artifice Studio name, logo or links from
+   the script, nor distribute modified versions.
+4. The images, renders and scenes you make with Foliant are yours.
+5. Foliant is provided "as is", without warranty of any kind. Artifice
+   Studio is not liable for any damage or loss arising from its use.
+   Save your scene before using any script.
+
+PORTUGUÊS
+1. O Foliant é gratuito. Você pode usá-lo sem custo, em trabalhos
+   pessoais e comerciais, em quantos computadores quiser.
+2. É proibido vender, revender, alugar, sublicenciar ou redistribuir
+   os arquivos do Foliant (inclusive o Foliant.mzp), sozinhos ou junto
+   com outros produtos, ou publicá-los para download em outro lugar.
+   Para indicar o Foliant, compartilhe o link oficial:
+   https://artificestudio.com.br/foliant
+3. É proibido remover o nome, o logo ou os links da Artifice Studio do
+   script, ou distribuir versões modificadas.
+4. As imagens, renders e cenas que você fizer com o Foliant são seus.
+5. O Foliant é fornecido "como está", sem garantia de qualquer tipo.
+   A Artifice Studio não se responsabiliza por danos ou perdas
+   decorrentes do uso. Salve a cena antes de usar qualquer script.
